@@ -19,6 +19,6 @@ How do you run it, might you ask? Well, here's how:
 6. Run ./infinity and enjoy the repeating quote! (You can always stop "infinity" with Ctrl-C.)
 
 This program is licensed under the Apache License, version 2.0.
-You are free to use, modify, and distribute this software under uts terms.
+You are free to use, modify, and distribute this software under its terms.
 
 See the LICENSE file for the full text.
