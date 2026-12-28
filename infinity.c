@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <unistd.h>
 #include <signal.h>
+#include <math.h>
 
 volatile sig_atomic_t keep_running = 1;
 
@@ -11,13 +12,29 @@ void handle_sigint(int sig) {
 
 int main(void) {
     signal(SIGINT, handle_sigint);
-    unsigned long i = 1;
+    double t = 0.0;
+    const char *text = "To infinity and beyond!!!!   ";
+
+
+    printf("\033[?25l");
 
     while (keep_running) {
-        printf("[%lu] To infinity and beyond!!!!\n", i++);
-        sleep(1);
+
+        for (int i = 0; text[i] != '\0'; i++) {
+            double phase = t + (i * 0.15);
+            int r = (int)((sin(phase) + 1.0) * 127.5);
+            int g = (int)((sin(phase + 2.0) + 1.0) * 127.5);
+            int b = (int)((sin(phase + 4.0) + 1.0) * 127.5);
+
+            printf("\033[1;38;2;%d;%d;%dm%c", r, g, b, text[i]);
+        }
+
+        fflush(stdout);
+        t += 0.25;
+        usleep(15000);
     }
 
-    printf("\nReached beyond! Exiting cleanly.\n");
+    
+    printf("\033[?25h\033[0m\nReached beyond! Exiting cleanly.\n");
     return 0;
 }

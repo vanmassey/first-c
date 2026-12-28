@@ -12,7 +12,7 @@ How do you run it, might you ask? Well, here's how:
 
 4. Run the command:
 
-	gcc infinity.c -o infinity
+	gcc infinity.c -o infinity -lm
 
 5. Make sure that it returns to your normal user prompt (e.g. user@computer:~$)
 

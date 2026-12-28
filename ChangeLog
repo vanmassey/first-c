@@ -3,4 +3,4 @@
 	* Added the main infinity.c program, the Apache 2.0 license, and a README with instructions on how to run it and the license terms, with reference to the
 	LICENSE file.
 	* Fixed typo in README and modified the C code.
-
+	* Updated README with the new command (addition of -lm) and redesigned the program. 
