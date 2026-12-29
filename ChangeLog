@@ -1,3 +1,7 @@
+2026-12-29  Max van Massey  <mvanmassey012@gmail.com>
+
+        Update text to Knuth quote and regenerate ChangeLog
+
 2026-12-28  Max van Massey  <mvanmassey012@gmail.com>
 
         Fix command in README and redesign output
