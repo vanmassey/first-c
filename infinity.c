@@ -13,13 +13,11 @@ void handle_sigint(int sig) {
 int main(void) {
     signal(SIGINT, handle_sigint);
     double t = 0.0;
-    const char *text = "To infinity and beyond!!!!   ";
-
+    const char *text = "Beware of bugs in the above code; I have only proved it correct, not tried it.   ";
 
     printf("\033[?25l");
 
     while (keep_running) {
-
         for (int i = 0; text[i] != '\0'; i++) {
             double phase = t + (i * 0.15);
             int r = (int)((sin(phase) + 1.0) * 127.5);
@@ -34,7 +32,6 @@ int main(void) {
         usleep(15000);
     }
 
-    
-    printf("\033[?25h\033[0m\nReached beyond! Exiting cleanly.\n");
+    printf("\033[?25h\033[0m\nCode proven correct! Exiting cleanly.\n");
     return 0;
 }
