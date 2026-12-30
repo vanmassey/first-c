@@ -21,4 +21,4 @@ How do you run it, might you ask? Well, here's how:
 This program is licensed under the Apache License, version 2.0.
 You are free to use, modify, and distribute this software under its terms.
 
-See the LICENSE file for the full text.
+See the LICENSES folder for the full text.
