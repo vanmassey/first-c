@@ -1,19 +1,29 @@
-2026-12-29  Max van Massey  <mvanmassey012@gmail.com>
+2026-12-30  Max van Massey <mvanmassey012@gmail.com>
 
-        Update text to Knuth quote and regenerate ChangeLog
+        * chore(license): add REUSE-compliant Apache-2.0 headers and license
+        text Add SPDX copyright and Apache-2.0 license headers across source
+        files, create .license sidecar files for README.txt and ChangeLog, and
+        add the official Apache-2.0 license text under LICENSES/.
 
-2026-12-28  Max van Massey  <mvanmassey012@gmail.com>
+2026-12-29  Max van Massey <mvanmassey012@gmail.com>
 
-        Fix command in README and redesign output
+        * ChangeLog regeneration error fixed
 
-2026-12-28  Max van Massey  <mvanmassey012@gmail.com>
+2026-12-29  Max van Massey <mvanmassey012@gmail.com>
 
-        Improve infinity.c output and fix README typo
+        * Update text to Knuth quote and regenerate ChangeLog
 
+2026-12-28  Max van Massey <mvanmassey012@gmail.com>
+
+        * Fix command in README and redesign output
+
+2026-12-28  Max van Massey <mvanmassey012@gmail.com>
+
+        * Improve infinity.c output and fix README typo
         - Add iteration counter to printed message
         - Handle SIGINT (Ctrl-C) for a clean exit
         - Fix typo in README.txt license section
 
-2026-12-28  Max van Massey  <mvanmassey012@gmail.com>
+2026-12-28  Max van Massey <mvanmassey012@gmail.com>
 
-        Initial commit
+        * Initial commit
